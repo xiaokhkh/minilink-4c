@@ -1,0 +1,13 @@
+.DS_Store
+*.swp
+~$*
+__pycache__/
+.venv/
+.ruff_cache/
+/build/
+/work/
+.env
+.env.*
+*.url
+*.log
+*.bak

@@ -1,0 +1,17 @@
+*.md text eol=lf
+*.py text eol=lf
+*.csv -text
+*.eprj3 -text diff
+*.esch2 -text diff
+*.epcb2 -text diff
+*.ecfg -text diff
+*.epan2 -text diff
+*.enet -text diff
+*.step binary
+*.stl binary
+*.dxf binary
+*.zip binary
+*.epro2 binary
+*.xlsx binary
+*.pdf binary
+*.png binary

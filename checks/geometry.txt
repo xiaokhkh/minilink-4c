@@ -1,0 +1,36 @@
+Copper regions [('GTL', 206), ('G1', 83), ('G2', 147), ('GBL', 47)]
+Verified 368 copper pads on 90 electrically separate groups incl NC
+BOM, placement and netlist verified
+24 of 24 shell anchors in GTP
+
+base / cover intersection mm3 0.0
+base / PCB intersection mm3 0.0
+base / part 83 intersection mm3 0.0
+base / part 84 intersection mm3 0.0
+base / part 85 intersection mm3 0.0
+base / part 86 intersection mm3 0.0
+base / part 87 intersection mm3 0.0
+base / part 88 intersection mm3 0.0
+base all fitted bodies passed
+base / 4 M2.5 screws and nuts intersection mm3 0.0
+base / plug 13 -4.5 intersection mm3 0.0
+base / plug 37 -4.5 intersection mm3 0.0
+base / plug 61 -4.5 intersection mm3 0.0
+base / plug 85 -4.5 intersection mm3 0.0
+base / plug 13 68.5 intersection mm3 0.0
+base / plug 52.81 68.5 intersection mm3 0.0
+cover / PCB intersection mm3 0.0
+cover all fitted bodies passed
+cover / 4 M2.5 screws and nuts intersection mm3 0.0
+cover / plug 13 -4.5 intersection mm3 0.0
+cover / plug 37 -4.5 intersection mm3 0.0
+cover / plug 61 -4.5 intersection mm3 0.0
+cover / plug 85 -4.5 intersection mm3 0.0
+cover / plug 13 68.5 intersection mm3 0.0
+cover / plug 52.81 68.5 intersection mm3 0.0
+PCB / screws intersection mm3 0.0
+
+case/Base 1 True (-4.550000100000002, -1.2200001000000016, -5.8, 102.55, 71.2200001, 3.2250000000000005) 21302.4763687791
+mesh True True -6 37016 21301.458572970518
+case/Cover 1 True (-4.550000000000002, -1.2200001, 1.84, 102.55, 71.2200001, 11.400000000000002) 21479.640059893813
+mesh True True -6 38476 21478.398691931754
